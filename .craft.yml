@@ -15,5 +15,3 @@ targets:
   # package with no tag.
   - name: github
   - name: pypi
-  - name: sentry-pypi
-    internalPypiRepo: getsentry/pypi
