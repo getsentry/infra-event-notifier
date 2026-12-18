@@ -63,14 +63,11 @@ Each target in `.craft.yml` runs in order:
 |---|---|
 | `github` | Git tag plus a GitHub release, with notes read from `CHANGELOG.md` and the wheel/sdist from [`build.yml`](.github/workflows/build.yml) attached |
 | `pypi` | [Public PyPI](https://pypi.org/project/sentry-infra-event-notifier/) |
-| `sentry-pypi` | Internal index, `pypi.devinfra.sentry.io` |
 
-Consumers such as `getsentry/ops` and TACOS install from the internal index, so
-that is the one to check when confirming a release landed:
+To confirm a release landed:
 
 ```bash
-pip index versions sentry-infra-event-notifier \
-  --index-url https://pypi.devinfra.sentry.io/simple
+pip index versions sentry-infra-event-notifier
 ```
 
 ## Development
